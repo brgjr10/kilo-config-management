@@ -1,7 +1,7 @@
 import unittest
+from pathlib import Path
 from tkinter import BOTH
 from unittest import mock
-from pathlib import Path
 
 import kilo_manager
 
