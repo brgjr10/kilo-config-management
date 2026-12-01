@@ -8,13 +8,13 @@ import argparse
 import json
 import os
 import subprocess
-import sys
 import tempfile
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from tkinter import *
-from tkinter import ttk, messagebox, filedialog, simpledialog
+from tkinter import filedialog, simpledialog
+
 import ttkbootstrap as tb
 from ttkbootstrap.constants import *
 from ttkbootstrap.dialogs import Messagebox
